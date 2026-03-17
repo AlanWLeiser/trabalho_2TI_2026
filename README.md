@@ -1,9 +1,9 @@
 # React Trunfo
 > Objetivo: Desenvolver um jogo de cartas interativo no estilo "Super Trunfo" utilizando React, Vite e TypeScript (ou JavaScript Moderno).
 >
->Tema: Livre! Você pode criar um baralho sobre Jogadores de Futebol, Cantores(as) Pop, Filmes, Séries, Personagens de Anime, Carros, etc.
+>Tema: Livre! Você pode criar um Deck sobre Jogadores de Futebol, Cantores(as) Pop, Filmes, Séries, Personagens de Anime, Carros, etc.
 
-## 1. Estrutura de Dados (O Baralho)
+## 1. Estrutura de Dados (O Deck)
 - Antes de criar a tela, você precisa criar as suas cartas. Crie um Array de Objetos contendo pelo menos 10 cartas.
 - Você deve criar 4 atributos **além** do nome e imagem
 - Cada carta deve obrigatoriamente ter a seguinte estrutura (adapte os nomes dos atributos para o seu tema):
@@ -29,9 +29,9 @@
 ## 3. Os Modos da Aplicação
 - O seu projeto deve conseguir exibir as cartas de duas formas diferentes.
 
-  - Modo Galeria (Revisão de .map): Uma tela onde todas as 10 cartas do seu baralho aparecem listadas de uma vez, lado a lado, como um catálogo.
+  - Modo Galeria (Revisão de .map): Uma tela onde todas as 10 cartas do seu deck aparecem listadas de uma vez, lado a lado, como um catálogo.
 
-  - Modo Duelo (Pesquisa de useState): A arena de batalha. A tela deve mostrar apenas duas cartas sorteadas do baralho. Abaixo das cartas, deve existir um botão de "Sorteio" que, ao ser clicado, troca as cartas da tela.
+  - Modo Duelo (Pesquisa de useState): A arena de batalha. A tela deve mostrar apenas duas cartas sorteadas do deck. Abaixo das cartas, deve existir um botão de "Sorteio" que, ao ser clicado, troca as cartas da tela.
 
 > Missão de Pesquisa: Como você faz para a tela atualizar e mostrar cartas novas sem recarregar a página? Você precisará pesquisar e implementar o hook useState do React para guardar as "cartas atuais" da arena.
 
