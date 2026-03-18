@@ -33,6 +33,15 @@
 
   - Modo Duelo (Pesquisa de useState): A arena de batalha. A tela deve mostrar apenas duas cartas sorteadas do deck. Abaixo das cartas, deve existir um botão de "Sorteio" que, ao ser clicado, troca as cartas da tela.
 
+Use essa função para sortear um número aleatório:
+Parâmetros:
+- `min`: número mínimo
+- `max`: número máximo
+  
+```javascript
+const randomNumber=(min:number,max:number)=> Math.round(Math.random() * (max - min) + min);
+```
+
 > Missão de Pesquisa: Como você faz para a tela atualizar e mostrar cartas novas sem recarregar a página? Você precisará pesquisar e implementar o hook useState do React para guardar as "cartas atuais" da arena.
 
 ## 4. O Componente Card (Uso de Props)
