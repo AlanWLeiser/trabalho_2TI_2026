@@ -42,6 +42,32 @@ Parâmetros:
 const randomNumber=(min:number,max:number)=> Math.round(Math.random() * (max - min) + min);
 ```
 
+### Renderizando Lista de cartas
+
+- No React, nós não usamos o `for` tradicional para desenhar listas na tela. Usamos o método `.map()`. 
+
+#### Como usar no JSX:
+- Abra chaves `{}` no meio do seu HTML, chama o array e usa o `.map()`. Para cada item, você retorna o componente que quer desenhar.
+
+```tsx
+{MEU_BARALHO.map((carta, index) => (
+  <Card 
+    key={index} // ⚠️ OBRIGATÓRIO: O React exige uma chave única para cada item de uma lista!
+    nome={carta.nome}
+    imagem={carta.imagem}
+    atributo1={carta.atributo1}
+    /* ...passe o resto das propriedades aqui */
+  />
+))}
+```
+- Parâmetros:
+
+  - `carta`: É o objeto atual que a "máquina" está lendo no momento (contém o nome, imagem, etc).
+
+  - `index`: É a posição do item no array (0, 1, 2...). Usamos isso na propriedade key para o React organizar a tela sem bugar.
+ 
+
+
 > Missão de Pesquisa: Como você faz para a tela atualizar e mostrar cartas novas sem recarregar a página? Você precisará pesquisar e implementar o hook useState do React para guardar as "cartas atuais" da arena.
 
 ## 4. O Componente Card (Uso de Props)
